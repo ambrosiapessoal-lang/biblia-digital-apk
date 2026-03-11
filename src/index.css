@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bible-bg: #0A0F2A;
+  --color-bible-gold: #FFD700;
+  --color-bible-glow: #FFA500;
+  --color-bible-surface: #12183b;
+  --color-bible-surface-light: #1a2250;
+  
+  --font-serif: 'Cormorant Garamond', serif;
+}
+
+body {
+  background-color: var(--color-bible-bg);
+  color: var(--color-bible-gold);
+  font-family: var(--font-serif);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 20px rgba(255, 165, 0, 0.3);
+}
+
+.icon-glow {
+  filter: drop-shadow(0 0 8px rgba(255, 165, 0, 0.6));
+}
+
+.bg-gradient-bible {
+  background: radial-gradient(circle at top right, #1a2250 0%, #0A0F2A 60%);
+}
+
+.glass-panel {
+  background: rgba(18, 24, 59, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
